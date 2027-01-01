@@ -1,0 +1,6 @@
+{
+  "name": "বাস সিমুলেটর গ্রাম বাংলা",
+  "description": "Realistic 3D rural Bangladeshi bus driving & passenger simulator featuring ইতিহাস পরিবহন along the Dhaka–Dinajpur kacha road.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
